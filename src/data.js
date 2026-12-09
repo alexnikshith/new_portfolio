@@ -306,7 +306,7 @@ export const education = [
     institution: "Amrita Vishwa Vidyapeetham, Coimbatore",
     period: "2023 - 2027",
     description: "Focusing on Software Engineering, Machine Learning, Cloud Systems, and Blockchain. Active participant in technical symposiums and university coding initiatives.",
-    score: "Currently Pursuing (3rd Year)",
+    score: "Currently Pursuing (Final Year)",
     icon: BookOpen
   },
   {
