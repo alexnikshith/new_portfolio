@@ -146,6 +146,25 @@ export const projects = [
     metrics: "AES-256-GCM • PBKDF2-SHA-256 (600K iter) • Zero-Knowledge Sync"
   },
   {
+    id: "nick-ai",
+    title: "nick.ai: Local Privacy-First AI Assistant",
+    shortTitle: "nick.ai Assistant",
+    subtitle: "Ollama & Llama 3.2 Local Inference with RAG, Voice & Web Search",
+    period: "2026",
+    description: "A privacy-first AI assistant built with Streamlit, Ollama, and Llama 3.2 that runs 100% locally on user hardware, featuring document RAG, hands-free voice mode, Codex developer mode, and live web search.",
+    highlights: [
+      "Built local LLM inference pipeline powered by Ollama and Llama 3.2 with an OpenAI-compatible local server and zero external data tracking",
+      "Implemented local folder RAG knowledge base, Codex developer mode, and live web search via DuckDuckGo and Tavily",
+      "Engineered integrated hands-free voice recording with smart FFmpeg handling and a custom Onyx/Cyan Streamlit UI"
+    ],
+    tags: ["Python", "Streamlit", "Ollama", "Llama 3.2", "RAG", "DuckDuckGo", "Tavily", "FFmpeg"],
+    github: "https://github.com/alexnikshith/nick.ai",
+    demo: "https://nick-ai.streamlit.app/",
+    category: "AI/ML & Data",
+    featured: true,
+    metrics: "100% Local Inference • RAG + Voice Mode + Live Web Search"
+  },
+  {
     id: "eduanalytics",
     title: "EduAnalytics: AI Student Marks Analyser",
     shortTitle: "EduAnalytics SaaS",
