@@ -127,6 +127,25 @@ export const projects = [
     metrics: "Full-Stack MERN • Interactive Recharts & AI Advisory"
   },
   {
+    id: "nicks-vault",
+    title: "Nick's Vault: Zero-Knowledge Password Manager",
+    shortTitle: "Nick's Vault",
+    subtitle: "Client-Side AES-256-GCM Encryption & Cloud Sync",
+    period: "2026",
+    description: "A minimal, zero-knowledge personal password manager featuring real client-side Web Crypto encryption (AES-256-GCM & PBKDF2-SHA-256) and cross-device cloud sync via Vercel Private Blob with offline IndexedDB fallback.",
+    highlights: [
+      "Implemented client-side AES-256-GCM encryption and non-extractable PBKDF2-SHA-256 (600,000 iterations) key derivation via the Web Crypto API",
+      "Built zero-knowledge cross-device sync using Vercel Private Blob serverless endpoints (/api/vault) with timing-safe write token verification and IndexedDB fallback",
+      "Engineered on-demand credential reveal with 15-second auto-hide, CSPRNG password generator, bulk import, and 5-minute inactivity auto-lock"
+    ],
+    tags: ["React", "Vite", "Tailwind CSS", "Web Crypto API", "AES-256-GCM", "PBKDF2", "Vercel Blob", "IndexedDB"],
+    github: "https://github.com/alexnikshith/nicks-vault",
+    demo: "https://nicksvault.vercel.app",
+    category: "Cybersecurity",
+    featured: true,
+    metrics: "AES-256-GCM • PBKDF2-SHA-256 (600K iter) • Zero-Knowledge Sync"
+  },
+  {
     id: "eduanalytics",
     title: "EduAnalytics: AI Student Marks Analyser",
     shortTitle: "EduAnalytics SaaS",
